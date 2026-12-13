@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme{--font-serif:"Cormorant Garamond",serif;--font-sans:Inter,sans-serif;--color-ivory:#F8F6F1;--color-cream:#EFEAE2;--color-espresso:#29231F;--color-taupe:#A99A89;--color-warm:#77716A;}
+body{background:#F8F6F1;color:#29231F;font-family:var(--font-sans);font-weight:300;overflow-x:hidden}
+.label{font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+.btn{display:inline-block;border-radius:999px;padding:.85rem 1.8rem;font-size:11px;letter-spacing:.2em;text-transform:uppercase;transition:.3s;cursor:pointer}
+.btn-dark{background:#29231F;color:#F8F6F1}.btn-dark:hover{background:#77716A}
+.btn-line{border:1px solid #29231F}.btn-line:hover{background:#29231F;color:#F8F6F1}
+.inp{width:100%;border:1px solid #A99A89;border-radius:14px;padding:.8rem 1rem;background:#fff;outline:none}
